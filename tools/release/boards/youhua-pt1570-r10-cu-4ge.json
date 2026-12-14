@@ -3,7 +3,7 @@
   "board_id": "PT1570-R10-CU-4GE",
   "defconfig": "youhua-pt1570-r10-cu-4ge_defconfig",
   "bl33_budget": 477351,
-  "stock_sha256": "5ee1e8f8853bd4ba8b06ac6410e421cf3bcaa0b68e994f3de853b7f86d4c01b1",
+  "stock_sha256": "420579a87c02b8c89e0813632cacd9adc729ae362dfc7d17328af6790eaa8260",
   "layout": {
     "boot_size": 2097152,
     "fip_slot_offsets": [
